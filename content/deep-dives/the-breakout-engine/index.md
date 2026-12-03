@@ -1,7 +1,7 @@
 ---
 title: "The Breakout Engine: Why I Deleted My Smartest Filter"
-date: 2026-12-03
-draft: true
+date: 2026-12-02
+draft: false
 description: "How a day-high breakout strategy ended up with a one-sentence rule instead of a clever positional filter, and what three live sessions taught me about tuning against rare events."
 summary: "The story of a feature that looked brilliant on paper — a zone filter to arbitrate between EMA crossovers and day-high breakouts. Three sessions of logs later, I replaced it with one sentence."
 tags: ["strategy", "design-decisions", "breakout"]

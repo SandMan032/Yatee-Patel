@@ -1,7 +1,7 @@
 ---
 title: "The Strategy Engine: Why a Crossover Is Not a Signal"
-date: 2026-12-03
-draft: true
+date: 2026-11-30
+draft: false
 description: "How the scalping bot turns 15-second candles into trade signals: a TWAP regime filter, a strict EMA crossover and three more checks a candle must pass."
 summary: "A deep dive into the strategy engine — how TWAP and a 5/15 EMA crossover are computed candle by candle, and why a signal only exists when five separate checks agree."
 tags: ["strategy", "indicators", "python"]

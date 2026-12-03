@@ -1,7 +1,7 @@
 ---
 title: "Surviving a Broker API Rewrite: Bridging an Async WebSocket into a Threaded Bot"
 date: 2026-12-03
-draft: true
+draft: false
 description: "The broker replaced its callback WebSocket with an async client. How I rebuilt the bot's ingestion layer around two threads and a queue, and the order-call bug that paper trading could never catch."
 summary: "When Kotak replaced its callback-based market feed with an async client, the old calls stopped working. Here's the two-thread bridge, the subscription reconciler, and the bug that would have rejected every live order."
 tags: ["websockets", "asyncio", "migration"]

@@ -1,7 +1,7 @@
 ---
 title: "The Risk Manager: A Trailing Stop That Never Needs a Take-Profit"
-date: 2026-12-03
-draft: true
+date: 2026-12-01
+draft: false
 description: "How the scalping bot protects every options trade with a two-phase trailing stop-loss, watched every 0.2 seconds, with no take-profit order — and the one exit it can't protect against."
 summary: "A deep dive into the risk manager: the 20% initial stop, the breakeven lock, the stepping trail, a real trade worked through to the rupee, and what 158 recorded exits say about where the money is actually lost."
 tags: ["risk-management", "orders", "python"]
